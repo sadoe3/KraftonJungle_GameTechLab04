@@ -1,0 +1,172 @@
+{
+  "checked_on": "2026-12-09",
+  "author": "CHOI KANG IN (sadoe3)",
+  "archive_org": "https://github.com/KangIn-TechLab-Archive",
+  "sources": [
+    {
+      "week": "01",
+      "project": "The Last Circle",
+      "repository": "KangIn-TechLab-Archive/Week01_TheLastCircle",
+      "url": "https://github.com/KangIn-TechLab-Archive/Week01_TheLastCircle",
+      "archive_url": "https://github.com/KangIn-TechLab-Archive/Week01_TheLastCircle",
+      "visibility": "public",
+      "ref": "main",
+      "commit": "87e7146cb4124bf640c7c129182ea0183d12e9f2",
+      "commit_url": "https://github.com/KangIn-TechLab-Archive/Week01_TheLastCircle/commit/87e7146cb4124bf640c7c129182ea0183d12e9f2"
+    },
+    {
+      "week": "02",
+      "project": "Macaw Engine",
+      "repository": "wewe231223/Macaw",
+      "url": "https://github.com/wewe231223/Macaw",
+      "archive_url": "https://github.com/KangIn-TechLab-Archive/Week02_Macaw",
+      "visibility": "public",
+      "ref": "master",
+      "commit": "3d51cb3a61d4ca586856df00c61156427e5fca92",
+      "commit_url": "https://github.com/wewe231223/Macaw/commit/3d51cb3a61d4ca586856df00c61156427e5fca92"
+    },
+    {
+      "week": "03",
+      "project": "Engine 구조 · Rendering Process",
+      "repository": "dlrudgh07/JungleTechLab_Week3",
+      "url": "https://github.com/dlrudgh07/JungleTechLab_Week3",
+      "archive_url": "https://github.com/KangIn-TechLab-Archive/Week03_JungleTechLab_Week3",
+      "visibility": "public",
+      "ref": "main",
+      "commit": "42fdf66fd5e5b38ab469c952f54562ffa088948f",
+      "commit_url": "https://github.com/dlrudgh07/JungleTechLab_Week3/commit/42fdf66fd5e5b38ab469c952f54562ffa088948f"
+    },
+    {
+      "week": "04",
+      "project": "Multiple Viewports · View Frustum",
+      "repository": "Seokwon-Park/Techlab4_Week04_Team4",
+      "url": "https://github.com/Seokwon-Park/Techlab4_Week04_Team4",
+      "archive_url": "https://github.com/KangIn-TechLab-Archive/Week04_Techlab4_Week04_Team4",
+      "visibility": "private",
+      "ref": "main",
+      "commit": "5da3fb555cddb2a1bb9358c8ab4c05ecc1c18607",
+      "commit_url": "https://github.com/Seokwon-Park/Techlab4_Week04_Team4/commit/5da3fb555cddb2a1bb9358c8ab4c05ecc1c18607"
+    },
+    {
+      "week": "05",
+      "project": "Profiler · Culling · Spatial · LOD",
+      "repository": "rurain7763/WEEK5TEAM7",
+      "url": "https://github.com/rurain7763/WEEK5TEAM7",
+      "archive_url": "https://github.com/KangIn-TechLab-Archive/Week05_WEEK5TEAM7",
+      "visibility": "public",
+      "ref": "main",
+      "commit": "8f38604b9e17f9acb172977ffdc04c1f9b47ad64",
+      "commit_url": "https://github.com/rurain7763/WEEK5TEAM7/commit/8f38604b9e17f9acb172977ffdc04c1f9b47ad64"
+    },
+    {
+      "week": "06",
+      "project": "PIE · Fog · FXAA",
+      "repository": "Kimyoungkyun-jg/week6_team5",
+      "url": "https://github.com/Kimyoungkyun-jg/week6_team5",
+      "archive_url": "https://github.com/KangIn-TechLab-Archive/Week06_week6_team5",
+      "visibility": "public",
+      "ref": "develop",
+      "commit": "363772ac9db6c829c581963dfcd2d4087ec9521f",
+      "commit_url": "https://github.com/Kimyoungkyun-jg/week6_team5/commit/363772ac9db6c829c581963dfcd2d4087ec9521f"
+    },
+    {
+      "week": "07",
+      "project": "Tile-Based Light Culling",
+      "repository": "sadoe3/TechLabWeek7Team4",
+      "url": "https://github.com/sadoe3/TechLabWeek7Team4",
+      "archive_url": "https://github.com/KangIn-TechLab-Archive/Week07_TechLabWeek7Team4",
+      "visibility": "public",
+      "ref": "develop",
+      "commit": "f075900b259089021325a59b1c61f8bbcdc85bfc",
+      "commit_url": "https://github.com/sadoe3/TechLabWeek7Team4/commit/f075900b259089021325a59b1c61f8bbcdc85bfc"
+    },
+    {
+      "week": "08",
+      "project": "Shadow Mapping · Directional CSM",
+      "repository": "Y0ngjun/GTL4_WEEK8_TEAM9",
+      "url": "https://github.com/Y0ngjun/GTL4_WEEK8_TEAM9",
+      "archive_url": "https://github.com/KangIn-TechLab-Archive/Week08_GTL4_WEEK8_TEAM9",
+      "visibility": "public",
+      "ref": "main",
+      "commit": "9934217e9b1035296d406d54785b3bddcecde62c",
+      "commit_url": "https://github.com/Y0ngjun/GTL4_WEEK8_TEAM9/commit/9934217e9b1035296d406d54785b3bddcecde62c"
+    },
+    {
+      "week": "09",
+      "project": "Collision · Camera Manager",
+      "repository": "sadoe3/TechLab_Week9_Team8",
+      "url": "https://github.com/sadoe3/TechLab_Week9_Team8",
+      "archive_url": "https://github.com/KangIn-TechLab-Archive/Week09_TechLab_Week9_Team8",
+      "visibility": "public",
+      "ref": "develop",
+      "commit": "5ef00cfd955b4a56f8f85c6ead0705119aa9ac0a",
+      "commit_url": "https://github.com/sadoe3/TechLab_Week9_Team8/commit/5ef00cfd955b4a56f8f85c6ead0705119aa9ac0a"
+    },
+    {
+      "week": "10",
+      "project": "FBX Importer",
+      "repository": "Seokwon-Park/Techlab4_Week10_Team3",
+      "url": "https://github.com/Seokwon-Park/Techlab4_Week10_Team3",
+      "archive_url": "https://github.com/KangIn-TechLab-Archive/Week10_Techlab4_Week10_Team3",
+      "visibility": "public",
+      "ref": "dev",
+      "commit": "936bdebcd54815dd90b73c31b46c07659369eece",
+      "commit_url": "https://github.com/Seokwon-Park/Techlab4_Week10_Team3/commit/936bdebcd54815dd90b73c31b46c07659369eece"
+    },
+    {
+      "week": "11",
+      "project": "Anim Graph · Pose Blending · Anim Notify",
+      "repository": "ppika-chu/week11_team6",
+      "url": "https://github.com/ppika-chu/week11_team6",
+      "archive_url": "https://github.com/KangIn-TechLab-Archive/Week11_week11_team6",
+      "visibility": "public",
+      "ref": "main",
+      "commit": "f424318b6b9b0836dab3b803e9e367450e50fd25",
+      "commit_url": "https://github.com/ppika-chu/week11_team6/commit/f424318b6b9b0836dab3b803e9e367450e50fd25"
+    },
+    {
+      "week": "12",
+      "project": "Crash Dump · PDB · Symbol Server",
+      "repository": "sadoe3/TechLab_Week12_Team1",
+      "url": "https://github.com/sadoe3/TechLab_Week12_Team1",
+      "archive_url": "https://github.com/KangIn-TechLab-Archive/Week12_TechLab_Week12_Team1",
+      "visibility": "public",
+      "ref": "main",
+      "commit": "822ee3ee6e71fce03f07218a17e33f331ae62174",
+      "commit_url": "https://github.com/sadoe3/TechLab_Week12_Team1/commit/822ee3ee6e71fce03f07218a17e33f331ae62174"
+    },
+    {
+      "week": "13",
+      "project": "PhysX 4.1 · Depth of Field",
+      "repository": "grukall/Week13_Team7",
+      "url": "https://github.com/grukall/Week13_Team7",
+      "archive_url": "https://github.com/KangIn-TechLab-Archive/Week13_Week13_Team7",
+      "visibility": "public",
+      "ref": "main",
+      "commit": "fa8906054a648c6519d5373f7a807828b222652a",
+      "commit_url": "https://github.com/grukall/Week13_Team7/commit/fa8906054a648c6519d5373f7a807828b222652a"
+    },
+    {
+      "week": "14",
+      "project": "Terrain Physics (PhysX 5.9.1)",
+      "repository": "akghxhs55/Techlab4_Week14_Team3",
+      "url": "https://github.com/akghxhs55/Techlab4_Week14_Team3",
+      "archive_url": "https://github.com/KangIn-TechLab-Archive/Week14_Techlab4_Week14_Team3",
+      "visibility": "public",
+      "ref": "main",
+      "commit": "d34bbce92e3eee9ae4e49484d7bac8e51ea7a989",
+      "commit_url": "https://github.com/akghxhs55/Techlab4_Week14_Team3/commit/d34bbce92e3eee9ae4e49484d7bac8e51ea7a989"
+    },
+    {
+      "week": "15",
+      "project": "SOUL CARVER (Game Jam · GAS · Player Combat)",
+      "repository": "tiresomenist/GTLWeek15Team3",
+      "url": "https://github.com/tiresomenist/GTLWeek15Team3",
+      "archive_url": "https://github.com/KangIn-TechLab-Archive/Week15_GTLWeek15Team3",
+      "visibility": "public",
+      "ref": "Develop",
+      "commit": "1b55492ec8379d98ab897ea2b52e1071abeb4a9c",
+      "commit_url": "https://github.com/tiresomenist/GTLWeek15Team3/commit/1b55492ec8379d98ab897ea2b52e1071abeb4a9c"
+    }
+  ]
+}
