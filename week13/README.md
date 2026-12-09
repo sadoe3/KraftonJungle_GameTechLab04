@@ -2,7 +2,13 @@
 
 # 13주차 · PhysX 4.1 공용 Physics Interface · Depth of Field
 
-UE 4.27의 호출 책임을 기준으로 자체 엔진에 **PhysX 4.1 공용 물리 인터페이스**를 통합하고, 이어서 **Half-res Depth of Field(DoF)** 후처리 파이프라인을 구현한 13주차 팀 프로젝트입니다.
+![Week 13](https://img.shields.io/badge/Week-13-7c2d12?style=flat-square)
+![Tech](https://img.shields.io/badge/Tech-PhysX%204.1%20%C2%B7%20Half--res%20DoF-76B900?style=flat-square)
+![Commits](https://img.shields.io/badge/Author%20Commits-27-blue?style=flat-square)
+![Visibility](https://img.shields.io/badge/Repo-Public-2ea44f?style=flat-square)
+
+> [!TIP]
+> **핵심 성과:** UE 4.27 책임 구조를 기준으로 **PhysX 4.1 공용 물리 인터페이스**(World별 `PxScene` · 충돌 필터 · Sweep · CPU 파티클 쿼리)와 **Half-res Depth of Field(DoF)** 후처리 파이프라인을 함께 완성했습니다.
 
 ## 원본 저장소
 

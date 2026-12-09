@@ -2,7 +2,13 @@
 
 # 10주차 · FBX Importer
 
-Autodesk FBX SDK를 엔진에 연동해 외부 스켈레탈 메시·본 계층·스킨 웨이트·머티리얼·임베디드 텍스처를 엔진 바이너리 에셋으로 변환·로드하는 파이프라인을 구축한 10주차 팀 프로젝트입니다.
+![Week 10](https://img.shields.io/badge/Week-10-14532d?style=flat-square)
+![Tech](https://img.shields.io/badge/Tech-FBX%20SDK%20%C2%B7%20Binary%20Bake-22c55e?style=flat-square)
+![Commits](https://img.shields.io/badge/Author%20Commits-13-blue?style=flat-square)
+![Visibility](https://img.shields.io/badge/Repo-Public-2ea44f?style=flat-square)
+
+> [!NOTE]
+> Autodesk FBX SDK를 엔진에 연동해 외부 스켈레탈 메시·본 계층·스킨 웨이트·머티리얼·임베디드 텍스처를 엔진 바이너리 에셋으로 변환·로드하는 파이프라인을 구축한 10주차 팀 프로젝트입니다.
 
 ## 원본 저장소
 

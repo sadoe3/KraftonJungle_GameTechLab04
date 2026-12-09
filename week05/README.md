@@ -2,7 +2,13 @@
 
 # 5주차 · Profiler · Culling · Spatial Partitioning · LOD
 
-대규모 씬에서 프레임 병목을 측정하고, 공간 분할(Octree·BVH)·Frustum Culling·LOD·Tick 최적화를 적용한 5주차 팀 프로젝트입니다.
+![Week 05](https://img.shields.io/badge/Week-05-312e81?style=flat-square)
+![Tech](https://img.shields.io/badge/Tech-Profiler%20%C2%B7%20Octree%20%C2%B7%20BVH%20LOD-5C2D91?style=flat-square)
+![Commits](https://img.shields.io/badge/Author%20Commits-16-blue?style=flat-square)
+![Visibility](https://img.shields.io/badge/Repo-Public-2ea44f?style=flat-square)
+
+> [!NOTE]
+> 대규모 씬에서 프레임 병목을 측정하고, 공간 분할(Octree·BVH)·Frustum Culling·LOD·Tick 최적화를 적용한 5주차 팀 프로젝트입니다.
 
 ## 원본 저장소
 

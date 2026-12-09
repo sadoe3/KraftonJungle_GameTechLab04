@@ -2,7 +2,13 @@
 
 # 8주차 · Shadow Mapping · Directional CSM
 
-광원별 Shadow Mapping(Spot·Point·Directional)과 원거리·근거리 그림자 해상도 균형을 위한 Directional Cascaded Shadow Maps(CSM)를 구현한 8주차 팀 프로젝트입니다.
+![Week 08](https://img.shields.io/badge/Week-08-312e81?style=flat-square)
+![Tech](https://img.shields.io/badge/Tech-Shadow%20Mapping%20%C2%B7%20CSM-5C2D91?style=flat-square)
+![Commits](https://img.shields.io/badge/Author%20Commits-20-blue?style=flat-square)
+![Visibility](https://img.shields.io/badge/Repo-Public-2ea44f?style=flat-square)
+
+> [!NOTE]
+> 광원별 Shadow Mapping(Spot·Point·Directional)과 원거리·근거리 그림자 해상도 균형을 위한 Directional Cascaded Shadow Maps(CSM)를 구현한 8주차 팀 프로젝트입니다.
 
 ## 원본 저장소
 

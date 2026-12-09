@@ -2,7 +2,13 @@
 
 # 14주차 · Terrain Physics (PhysX 5.9.1)
 
-지형 한 조각의 높이 데이터가 PhysX 5.9.1 Heightfield 정적 충돌면이 되어 게임 질의·에디터 피킹/선택 표시·캐릭터 경사 판정·60Hz 고정 스텝 차량 주행으로 이어지는 흐름을 구현한 14주차 팀 프로젝트입니다.
+![Week 14](https://img.shields.io/badge/Week-14-7c2d12?style=flat-square)
+![Tech](https://img.shields.io/badge/Tech-PhysX%205.9.1%20Heightfield%20%C2%B7%2060Hz%20Vehicle-76B900?style=flat-square)
+![Commits](https://img.shields.io/badge/Author%20Commits-30-blue?style=flat-square)
+![Tests](https://img.shields.io/badge/Regression-265%20%2B%20Lua%2045%20%2B%20NoCol%2030%20PASS-2ea44f?style=flat-square)
+
+> [!TIP]
+> **핵심 성과:** Z-up Landscape 조각 높이를 Y-up `PxHeightField` 정적 충돌면으로 무오차 변환하고, 에디터 피킹·LOD 표면 외곽선·`NoCollision` 전용 선택·캐릭터 경사 보정·60Hz 고정 스텝 차량 주행까지 연결해 **회귀 7종 265개 · Lua 45개 · NoCollision 30개**를 통과했습니다.
 
 ## 원본 저장소
 

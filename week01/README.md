@@ -2,7 +2,12 @@
 
 # 1주차 · The Last Circle
 
-DirectX 11 기반으로 제한된 시간 안에 2D/3D 탑다운 생존 슈팅 게임 「The Last Circle」을 처음부터 제작한 1주차 팀 프로젝트입니다.
+![Week 01](https://img.shields.io/badge/Week-01-1f2937?style=flat-square)
+![Tech](https://img.shields.io/badge/Tech-DirectX%2011%20%C2%B7%20C%2B%2B-107C10?style=flat-square)
+![Visibility](https://img.shields.io/badge/Repo-Public%20Archive-2ea44f?style=flat-square)
+
+> [!NOTE]
+> DirectX 11 기반으로 제한된 시간 안에 2D/3D 탑다운 생존 슈팅 게임 「The Last Circle」을 처음부터 제작한 1주차 팀 프로젝트입니다.
 
 ## 원본 저장소
 

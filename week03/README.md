@@ -2,7 +2,13 @@
 
 # 3주차 · Engine 구조 · Rendering Process
 
-기존 엔진 구조를 분석하고, 렌더링 파이프라인 정리·오브젝트 피킹·씬 직렬화·에디터 편의 기능을 확장한 3주차 팀 프로젝트입니다.
+![Week 03](https://img.shields.io/badge/Week-03-1e3a5f?style=flat-square)
+![Tech](https://img.shields.io/badge/Tech-AABB%20Picking%20%C2%B7%20Gizmo%20%C2%B7%20Serialize-00599C?style=flat-square)
+![Commits](https://img.shields.io/badge/Author%20Commits-24-blue?style=flat-square)
+![Visibility](https://img.shields.io/badge/Repo-Public-2ea44f?style=flat-square)
+
+> [!NOTE]
+> 기존 엔진 구조를 분석하고, 렌더링 파이프라인 정리·오브젝트 피킹·씬 직렬화·에디터 편의 기능을 확장한 3주차 팀 프로젝트입니다.
 
 ## 원본 저장소
 

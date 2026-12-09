@@ -2,7 +2,14 @@
 
 # 15주차 · SOUL CARVER (게임잼 · GAS · Player Combat)
 
-14주간 발전시켜 온 자체 **Macaw 엔진**으로 완성한 Action RPG 게임잼 프로젝트 **「SOUL CARVER」**입니다. 씬에 따라 **Field(쿼터뷰 핵앤슬래시 · 해머 전용)**와 **BossArena(3인칭 보스전 · 태도 전용 · 보스 '미켈라의 칼날 말레니아')**로 플레이 스타일이 전환됩니다.
+![Week 15](https://img.shields.io/badge/Week-15%20Game%20Jam-7f1d1d?style=flat-square)
+![Tech](https://img.shields.io/badge/Tech-GAS%20%C2%B7%20AnimGraph%20%C2%B7%20XInput%2FDS4%20%C2%B7%20AsyncLoad-ef4444?style=flat-square)
+![Commits](https://img.shields.io/badge/Author%20Commits-140-blue?style=flat-square)
+![Tests](https://img.shields.io/badge/GAS%20Regression-70%20PASS%20%2F%200%20FAIL-2ea44f?style=flat-square)
+
+> [!TIP]
+> **핵심 성과:** 14주간 발전시켜 온 자체 **Macaw 엔진**으로 완성한 Action RPG **「SOUL CARVER」**에서 **본인 커밋 140건**으로 경량 GAS·태도/해머 전투·무기별 Anim Graph·Xbox/DS4 게임패드·보스전 락온·점진 로더(`FSceneLoadJob`)·씬 전환 에셋 캐시 유지까지 구현했으며, 최종 **`Tests/GAS/GASChecks.cpp` 70 PASS / 0 FAIL / 0 SKIP**을 달성했습니다.  
+> 씬에 따라 **Field(쿼터뷰 핵앤슬래시 · 해머 전용)**와 **BossArena(3인칭 보스전 · 태도 전용 · 보스 '미켈라의 칼날 말레니아')**로 전투 스타일이 전환됩니다.
 
 ## 원본 저장소
 

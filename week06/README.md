@@ -2,7 +2,13 @@
 
 # 6주차 · PIE · Fog · FXAA
 
-에디터 내 플레이(Play In Editor)와 화면 공간 후처리 효과(Scene Depth, Exponential Height Fog, FXAA)를 엔진 렌더 파이프라인에 연결한 6주차 팀 프로젝트입니다.
+![Week 06](https://img.shields.io/badge/Week-06-312e81?style=flat-square)
+![Tech](https://img.shields.io/badge/Tech-SceneDepth%20%C2%B7%20HeightFog%20%C2%B7%20FXAA-5C2D91?style=flat-square)
+![Commits](https://img.shields.io/badge/Author%20Commits-10-blue?style=flat-square)
+![Visibility](https://img.shields.io/badge/Repo-Public-2ea44f?style=flat-square)
+
+> [!NOTE]
+> 에디터 내 플레이(Play In Editor)와 화면 공간 후처리 효과(Scene Depth, Exponential Height Fog, FXAA)를 엔진 렌더 파이프라인에 연결한 6주차 팀 프로젝트입니다.
 
 ## 원본 저장소
 

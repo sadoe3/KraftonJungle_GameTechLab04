@@ -2,7 +2,13 @@
 
 # 11주차 · Anim Graph · Pose Blending · Anim Notify
 
-스켈레탈 애니메이션의 Bone별 포즈 블렌딩, `BlendSpace1D`, Anim Graph 실행 컨텍스트, 그리고 `AnimNotify` / `AnimNotifyState`·Lua 콜백 연동을 구현한 11주차 팀 프로젝트입니다.
+![Week 11](https://img.shields.io/badge/Week-11-14532d?style=flat-square)
+![Tech](https://img.shields.io/badge/Tech-AnimGraph%20%C2%B7%20BlendSpace1D%20%C2%B7%20Notify-22c55e?style=flat-square)
+![Commits](https://img.shields.io/badge/Author%20Commits-33-blue?style=flat-square)
+![Visibility](https://img.shields.io/badge/Repo-Public-2ea44f?style=flat-square)
+
+> [!NOTE]
+> 스켈레탈 애니메이션의 Bone별 포즈 블렌딩, `BlendSpace1D`, Anim Graph 실행 컨텍스트, 그리고 `AnimNotify` / `AnimNotifyState`·Lua 콜백 연동을 구현한 11주차 팀 프로젝트입니다.
 
 ## 원본 저장소
 

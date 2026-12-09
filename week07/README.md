@@ -2,7 +2,13 @@
 
 # 7주차 · Tile-Based Light Culling
 
-Forward+ 파이프라인의 핵심인 Compute Shader 기반 Tile-Based Light Culling과 Depth Pre-Pass, 조명 디버그 시각화를 구현한 7주차 팀 프로젝트입니다.
+![Week 07](https://img.shields.io/badge/Week-07-312e81?style=flat-square)
+![Tech](https://img.shields.io/badge/Tech-Compute%20Shader%20%C2%B7%20Forward%2B-5C2D91?style=flat-square)
+![Commits](https://img.shields.io/badge/Author%20Commits-31-blue?style=flat-square)
+![Visibility](https://img.shields.io/badge/Repo-Public-2ea44f?style=flat-square)
+
+> [!NOTE]
+> Forward+ 파이프라인의 핵심인 Compute Shader 기반 Tile-Based Light Culling과 Depth Pre-Pass, 조명 디버그 시각화를 구현한 7주차 팀 프로젝트입니다.
 
 ## 원본 저장소
 

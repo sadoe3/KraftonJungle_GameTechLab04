@@ -2,7 +2,13 @@
 
 # 2주차 · Macaw Engine 기초
 
-자체 3D 게임 엔진 **Macaw**의 초기 아키텍처를 설계하고, Core(`UObject`, 컨테이너, 직렬화, Undo)와 Rendering 경계를 구축한 2주차 팀 프로젝트입니다.
+![Week 02](https://img.shields.io/badge/Week-02-1e3a5f?style=flat-square)
+![Tech](https://img.shields.io/badge/Tech-UObject%20%C2%B7%20Serialize%20%C2%B7%20Undo-00599C?style=flat-square)
+![Commits](https://img.shields.io/badge/Author%20Commits-27-blue?style=flat-square)
+![Visibility](https://img.shields.io/badge/Repo-Public-2ea44f?style=flat-square)
+
+> [!NOTE]
+> 자체 3D 게임 엔진 **Macaw**의 초기 아키텍처를 설계하고, Core(`UObject`, 컨테이너, 직렬화, Undo)와 Rendering 경계를 구축한 2주차 팀 프로젝트입니다.
 
 ## 원본 저장소
 

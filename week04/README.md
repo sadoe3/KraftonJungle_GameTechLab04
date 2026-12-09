@@ -2,7 +2,13 @@
 
 # 4주차 · Multiple Viewports · View Frustum
 
-단일 뷰포트 엔진을 다중 뷰포트(Perspective + Top/Front/Side Orthographic)와 스플리터 구조로 확장하고 View Frustum을 적용한 4주차 팀 프로젝트입니다.
+![Week 04](https://img.shields.io/badge/Week-04-1e3a5f?style=flat-square)
+![Tech](https://img.shields.io/badge/Tech-Multi--Viewport%20%C2%B7%20Frustum-00599C?style=flat-square)
+![Commits](https://img.shields.io/badge/Author%20Commits-20-blue?style=flat-square)
+![Visibility](https://img.shields.io/badge/Repo-Private%20%F0%9F%94%92-6e7681?style=flat-square)
+
+> [!NOTE]
+> 단일 뷰포트 엔진을 다중 뷰포트(Perspective + Top/Front/Side Orthographic)와 스플리터 구조로 확장하고 View Frustum을 적용한 4주차 팀 프로젝트입니다.
 
 ## 원본 저장소
 

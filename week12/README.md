@@ -2,7 +2,13 @@
 
 # 12주차 · Crash Dump · PDB · Symbol Server
 
-개발 PC 밖에서 발생한 크래시도 당시 빌드의 콜스택과 정확한 Git 소스 본문으로 사후 분석할 수 있도록 MiniDump 수집·PDB Git Source Indexing·Symbol Store·VS 디버거 런처 자동화를 구축한 12주차 팀 프로젝트입니다.
+![Week 12](https://img.shields.io/badge/Week-12-7c2d12?style=flat-square)
+![Tech](https://img.shields.io/badge/Tech-MiniDump%20%C2%B7%20SrcSrv%20%C2%B7%20SymStore-f97316?style=flat-square)
+![Commits](https://img.shields.io/badge/Author%20Commits-16-blue?style=flat-square)
+![Visibility](https://img.shields.io/badge/Repo-Public-2ea44f?style=flat-square)
+
+> [!TIP]
+> **핵심 성과:** 외부 프로세스 `CrashDumpWriter`(Shared Memory + Event IPC) + PDB Git Source Indexing + 원클릭 VS 디버거 런처(`OpenCrashDump`)까지 전 구간을 자동화하고, 과거 커밋의 소스 파일 자동 취득(`Succeeded retrieving file`)을 검증했습니다.
 
 ## 원본 저장소
 

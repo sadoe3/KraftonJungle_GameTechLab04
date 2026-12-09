@@ -2,7 +2,13 @@
 
 # 9주차 · Collision · Camera Manager
 
-UE 스타일의 `APlayerCameraManager`·Camera Modifier·`USpringArmComponent`와 Shape Collision 기반 게임플레이 씬을 구현한 9주차 팀 프로젝트입니다.
+![Week 09](https://img.shields.io/badge/Week-09-14532d?style=flat-square)
+![Tech](https://img.shields.io/badge/Tech-CameraManager%20%C2%B7%20SpringArm-22c55e?style=flat-square)
+![Commits](https://img.shields.io/badge/Author%20Commits-43-blue?style=flat-square)
+![Visibility](https://img.shields.io/badge/Repo-Public-2ea44f?style=flat-square)
+
+> [!NOTE]
+> UE 스타일의 `APlayerCameraManager`·Camera Modifier·`USpringArmComponent`와 Shape Collision 기반 게임플레이 씬을 구현한 9주차 팀 프로젝트입니다.
 
 ## 원본 저장소
 
